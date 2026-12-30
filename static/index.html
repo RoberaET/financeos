@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINANCE OS</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand"><span class="brand-icon">◈</span> FINANCE OS</div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div class="side-card">
+        <div class="side-card-label">Ready to spend</div>
+        <div class="side-card-value" id="side-ready">ETB 0.00</div>
+        <div class="side-card-sub" id="side-networth"></div>
+      </div>
+    </div>
+  </aside>
+  <main id="main">
+    <header id="topbar">
+      <button id="menu-btn" aria-label="Menu">☰</button>
+      <h1 id="page-title">Dashboard</h1>
+      <div class="top-actions">
+        <div class="seg" id="cal-toggle" title="Calendar">
+          <button data-cal="ethiopian">ET</button><button data-cal="gregorian">GC</button>
+        </div>
+        <button id="theme-btn" class="icon-btn" title="Dark mode">◐</button>
+      </div>
+    </header>
+    <section id="view"></section>
+  </main>
+</div>
+<div id="modal-root"></div>
+<div id="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

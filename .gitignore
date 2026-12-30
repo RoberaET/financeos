@@ -1,0 +1,10 @@
+# Personal financial data — never commit
+finance_os.db
+*.db
+*.sqlite3
+finance-os-backup*.json
+*backup*.json
+.env
+__pycache__/
+*.pyc
+.DS_Store
